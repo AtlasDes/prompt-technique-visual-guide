@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Technique Visual Guide</title>
+<meta name="description" content="A visual guide to three core AI prompt engineering techniques: the CO-STAR framework, shot-based prompting, and negative prompting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #16242B;
+    --panel: #FBF4E6;
+    --ink: #F3EADA;
+    --ink-soft: #AFC2C2;
+    --teal: #7BAFA4;
+    --rust: #D08654;
+    --ochre: #D9A441;
+    --line: rgba(243, 234, 218, 0.14);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 5rem;
+  }
+
+  header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    line-height: 1.1;
+    margin: 0 0 0.6rem;
+  }
+
+  header p {
+    color: var(--ink-soft);
+    font-size: 1.1rem;
+    max-width: 55ch;
+    margin: 0 0 3rem;
+  }
+
+  section {
+    margin-bottom: 4rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--line);
+  }
+
+  section:first-of-type {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin: 0 0 0.9rem;
+  }
+
+  section p {
+    max-width: 65ch;
+    margin: 0 0 1.5rem;
+    color: var(--ink);
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+
+  .callout {
+    margin-top: 1.5rem;
+    padding: 1rem 1.2rem;
+    background-color: rgba(123, 175, 164, 0.1);
+    border-left: 3px solid var(--teal);
+    border-radius: 0 6px 6px 0;
+    font-size: 0.95rem;
+  }
+
+  .callout a {
+    color: var(--teal);
+    font-weight: 500;
+  }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 2rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  footer a { color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Prompt Technique Visual Guide</h1>
+    <p>Three ways to write AI prompts that get you a result worth using, instead of a generic first draft.</p>
+  </header>
+
+  <section>
+    <h2>The CO-STAR framework</h2>
+    <p>
+      A vague prompt leaves an AI guessing at what you actually want. CO-STAR
+      fixes that by naming six things explicitly: the background situation,
+      the specific task, how it should read, its emotional tone, who it's
+      for, and the format you expect back.
+    </p>
+    <figure>
+      <img src="images/costar_overview.png" alt="Diagram showing the six parts of the CO-STAR framework: Context, Objective, Style, Tone, Audience, and Response">
+    </figure>
+    <div class="callout">
+      Want to apply this to your own prompt? Try the
+      <a href="https://costar-prompt-builder-n7qnkck7rxhwzwn2pu3ahs.streamlit.app/">interactive CO-STAR Prompt Builder</a>.
+    </div>
+  </section>
+
+  <section>
+    <h2>Shot-based prompting</h2>
+    <p>
+      Sometimes it's easier to show the AI what you want than to describe
+      it. Adding examples to a prompt — none, one, or several — changes how
+      closely the output follows your intended pattern.
+    </p>
+    <figure>
+      <img src="images/shot_based_prompting.png" alt="Diagram showing zero-shot, one-shot, and multi-shot prompting, with more examples producing more consistent output">
+    </figure>
+  </section>
+
+  <section>
+    <h2>Negative prompting</h2>
+    <p>
+      You don't always know exactly what you want, but you usually know
+      what to avoid. Stating constraints directly — what not to say, what
+      tone to skip, what clichés to cut — often improves a result more than
+      any amount of positive instruction.
+    </p>
+    <figure>
+      <img src="images/negative_prompting.png" alt="Diagram showing a task passing through layers of negative constraints to produce specific, authentic writing">
+    </figure>
+  </section>
+
+  <footer>
+    Diagrams generated with <a href="https://www.napkin.ai/">Napkin AI</a>.
+    Content adapted from the "AI Foundations &amp; Prompt Engineering Mastery"
+    training material by Disha Kharbanda (Be10x).
+  </footer>
+
+</div>
+</body>
+</html>
