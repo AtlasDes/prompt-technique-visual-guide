@@ -4,7 +4,7 @@ A visual guide to three core prompt engineering techniques — the CO-STAR
 framework, shot-based prompting, and negative prompting — illustrated with
 diagrams generated in Napkin AI.
 
-🔗 Live page: *(add your GitHub Pages link here after deploying)*
+🔗 Live page: https://atlasdes.github.io/prompt-technique-visual-guide/
 
 ## Why this project
 
@@ -16,37 +16,38 @@ page anyone can skim in under two minutes.
 ## How it was built
 
 1. Wrote short, factual descriptions of each technique (see
-   `napkin_source_text.md`).
+`napkin\_source\_text.md`).
 2. Pasted each into [Napkin AI](https://www.napkin.ai/) (free tier) and
-   generated a diagram.
+generated a diagram.
 3. Built a single static HTML page combining the three diagrams with brief
-   context for each.
+context for each.
 4. Deployed for free on GitHub Pages.
 
 ## Project structure
 
 ```
-visual_guide/
+visual\_guide/
 ├── index.html              # the page itself
 ├── images/
-│   ├── costar_overview.png
-│   ├── shot_based_prompting.png
-│   └── negative_prompting.png
-├── napkin_source_text.md   # source text used to generate each diagram
+│   ├── costar\_overview.png
+│   ├── shot\_based\_prompting.png
+│   └── negative\_prompting.png
+├── napkin\_source\_text.md   # source text used to generate each diagram
 └── README.md
 ```
 
 ## Deploy for free (GitHub Pages)
 
 1. Create a public GitHub repo and upload `index.html`, the `images/`
-   folder, and this README, keeping the same structure.
+folder, and this README, keeping the same structure.
 2. Go to the repo's **Settings** → **Pages**.
 3. Under "Build and deployment", set **Source** to "Deploy from a branch",
-   branch `main`, folder `/ (root)`. Save.
+branch `main`, folder `/ (root)`. Save.
 4. GitHub gives you a live URL within a minute or two, typically
-   `https://yourusername.github.io/repo-name/`.
+`https://yourusername.github.io/repo-name/`.
 
 ## Credits
 
 Diagrams generated with Napkin AI. Content adapted from the "AI Foundations
-& Prompt Engineering Mastery" training material by Disha Kharbanda (Be10x).
+\& Prompt Engineering Mastery" training material by Disha Kharbanda (Be10x).
+
